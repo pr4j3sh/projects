@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>projects · pr4j3sh</title>
+    <meta name="description" content="A living directory of pr4j3sh projects, fetched directly from GitHub." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg"></div>
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">pr4j3sh / ecosystem</p>
+        <h1>Projects</h1>
+        <p class="lede">A living directory of things I'm building. This list is fetched directly from GitHub — no manual curation.</p>
+        <nav class="toplinks" aria-label="Global links">
+          <a href="https://pr4j3sh.github.io/pr4j3sh/" target="_blank" rel="noreferrer">site</a>
+          <a href="https://chatw4j3.vercel.app/" target="_blank" rel="noreferrer">chat</a>
+          <a href="https://github.com/pr4j3sh" target="_blank" rel="noreferrer">github</a>
+          <a href="https://github.com/pr4j3sh/projects" target="_blank" rel="noreferrer">source</a>
+        </nav>
+      </header>
+
+      <section class="controls" aria-label="Filters">
+        <label class="search">
+          <span>Search</span>
+          <input id="search" type="search" placeholder="name, description, language, topic..." autocomplete="off" />
+        </label>
+        <label>
+          <span>Type</span>
+          <select id="type">
+            <option value="all">All</option>
+            <option value="sources">Sources</option>
+            <option value="forks">Forks</option>
+            <option value="archived">Archived</option>
+          </select>
+        </label>
+        <label>
+          <span>Sort</span>
+          <select id="sort">
+            <option value="updated">Recently updated</option>
+            <option value="stars">Stars</option>
+            <option value="name">Name</option>
+            <option value="created">Recently created</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="stats" id="stats" aria-live="polite"></section>
+      <section class="grid" id="grid" aria-live="polite">
+        <div class="loading">Fetching repositories from GitHub…</div>
+      </section>
+
+      <footer class="footer">
+        <div>Data: <a href="https://api.github.com/users/pr4j3sh/repos" target="_blank" rel="noreferrer">GitHub API</a></div>
+        <div class="footer-links">
+          <a href="https://pr4j3sh.github.io/pr4j3sh/" target="_blank" rel="noreferrer">pr4j3sh</a>
+          <a href="https://chatw4j3.vercel.app/" target="_blank" rel="noreferrer">chat</a>
+          <a href="https://github.com/pr4j3sh" target="_blank" rel="noreferrer">github</a>
+        </div>
+      </footer>
+    </main>
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
